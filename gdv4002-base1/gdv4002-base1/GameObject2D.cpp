@@ -57,24 +57,22 @@ void GameObject2D::render() {
 	glPopMatrix();
 }
 
-//float growOrShrink = 0.2f;
-
 void GameObject2D::update(double tDelta) 
 {
-	if (size.x <= 0.25f)
+	if (size.x <= MIN_SIZE)
 	{
 		growOrShrink = -growOrShrink;
-		size = glm::vec2(0.25f, 0.25f);
+		size = glm::vec2(MIN_SIZE, MIN_SIZE);
 	}
 	else
 	{	
 		// nothing
 	}
 
-	if (size.x >= 0.3f)
+	if (size.x >= MAX_SIZE)
 	{
 		growOrShrink = -growOrShrink;
-		size = glm::vec2(0.3f, 0.3f);
+		size = glm::vec2(MAX_SIZE, MAX_SIZE);
 	}
 	else
 	{	
