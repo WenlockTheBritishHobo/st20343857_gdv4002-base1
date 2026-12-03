@@ -31,7 +31,7 @@ int main(void) {
 
 	TextureProperties prop;
 	player1->textureID = fiLoadTexture("Resources\\Textures\\player1_ship.png", prop.NearestFilterTexture());
-	player2->textureID = fiLoadTexture("Resources\\Textures\\player1_ship.png", prop.NearestFilterTexture());
+	player2->textureID = fiLoadTexture("Resources\\Textures\\player2_ship.png", prop.NearestFilterTexture());
 
 	GameObject2D* player1Object = getObject("player1");
 	GameObject2D* player2Object = getObject("player2");
