@@ -3,6 +3,8 @@
 #include "GraphicsCore.h"
 #include <glm/glm.hpp>
 
+class Engine;
+
 class GameObject2D {
 
 public:
@@ -11,8 +13,10 @@ public:
 
 	// angle of rotation in radians
 	float orientation = 0.0f; 
-	float growOrShrink = 0.2f;
 
+	float growOrShrink = 0.2f;
+	
+	const float playerRotationSpeed = glm::radians(90.0f);
 	const float MIN_SIZE = 0.25f;
 	const float MAX_SIZE = 0.3f;
 

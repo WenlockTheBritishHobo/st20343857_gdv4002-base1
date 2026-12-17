@@ -59,6 +59,8 @@ void GameObject2D::render() {
 
 void GameObject2D::update(double tDelta) 
 {
+	//GameObjectCollection enemies = getObjectCollection("enemy");
+	
 	if (size.x <= MIN_SIZE)
 	{
 		growOrShrink = -growOrShrink;
@@ -82,4 +84,7 @@ void GameObject2D::update(double tDelta)
 	float sizeTime = growOrShrink * tDelta;
 	
 	size += glm::vec2(sizeTime, sizeTime);
+
+	
+	orientation += playerRotationSpeed * tDelta;
 }
